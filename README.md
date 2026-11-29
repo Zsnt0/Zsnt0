@@ -2,11 +2,7 @@
 
 Senior **Electrical & Computer Engineering** student at King Abdulaziz University (Jeddah). I build things where hardware meets software: microcontrollers and PCBs, IoT devices, and AI-powered tools.
 
-- 🔭 Now: **NILM smart-home energy monitor** (ESP32 + machine learning), my senior design project
-- 🤖 General Manager of **RoboTactic**, a university robotics competition
-- 🛠️ VP of Innovation Projects at the Manufacturing Community: I supervise 6 student hardware projects
-- 🥈 **2nd place, Tanmiyathon 2026** (Economic Track) with RAWI, a multi-agent AI marketing platform
-- 🎯 Looking for a **Summer 2027 co-op** in software or hardware engineering
+-
 
 ### Featured projects
 
