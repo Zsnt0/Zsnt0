@@ -15,7 +15,6 @@ Senior **Electrical & Computer Engineering** student at King Abdulaziz Universit
 | [**simon-says-pic18f**](https://github.com/Zsnt0/simon-says-pic18f) | A game built from scratch on a custom PCB: firmware, buttons, LEDs, buzzer | C · PIC18F4580 · KiCad |
 | [**port-anchorage-dispatch**](https://github.com/Zsnt0/port-anchorage-dispatch) | Priority dispatch cut critical-ship waits 65% on 1,000 ships; a heap made it ~39× cheaper than a list | Python · DSA · Tkinter |
 | [**ev-charging-station-sim**](https://github.com/Zsnt0/ev-charging-station-sim) | Priority + dynamic power halved average wait (28.6 → 14.0 min) | Java · OOP · Swing |
-| [**walkwatt**](https://github.com/Zsnt0/walkwatt) | Interactive prototype page for a kinetic + solar walkway concept for the Jeddah corniche | HTML · JS · Vercel |
 | [**RAWI**](https://github.com/Zsnt0/RAWI) | Multi-agent AI that plans marketing campaigns for small Saudi businesses (team project) | React · FastAPI · LLM agents |
 | [**battleship-python**](https://github.com/Zsnt0/battleship-python) | Terminal Battleship with a hunt-and-target AI | Python |
 
