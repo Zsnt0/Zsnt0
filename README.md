@@ -21,8 +21,8 @@ Senior **Electrical & Computer Engineering** student at King Abdulaziz Universit
 
 ### Tools I use
 
-**Embedded:** ESP32 · Arduino · Raspberry Pi · PIC18F (MPLAB XC8) · I2C/UART/SPI · ESP-NOW · KiCad · Verilog
-**Software:** Python · Java · C/C++ · Git · Firebase · Vercel
+**Embedded:** ESP32 · Arduino · Raspberry Pi · PIC18F (MPLAB XC8) · I2C/UART/SPI · ESP-NOW · KiCad · Verilog<br>
+**Software:** Python · Java · C/C++ · Git · Firebase · Vercel<br>
 **AI:** Machine learning · multi-agent LLM systems
 
 ### Contact
